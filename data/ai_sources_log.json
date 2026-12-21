@@ -1,11 +1,11 @@
 {
-  "timestamp": "2026-12-21T00:49:04.215940+00:00",
-  "finished_at": "2026-12-21T00:49:20.557653+00:00",
-  "total_articles": 214,
+  "timestamp": "2026-12-21T06:34:17.486937+00:00",
+  "finished_at": "2026-12-21T06:34:38.667686+00:00",
+  "total_articles": 194,
   "total_sources": 25,
-  "ok_count": 13,
-  "error_count": 4,
-  "empty_count": 8,
+  "ok_count": 12,
+  "error_count": 7,
+  "empty_count": 6,
   "health": {
     "arXiv cs.AI": "failing(1)",
     "arXiv cs.LG": "failing(1)",
@@ -14,6 +14,7 @@
     "arXiv cs.RO": "failing(1)",
     "AI News": "failing(1)",
     "VentureBeat AI": "failing(1)",
+    "Google DeepMind": "failing(1)",
     "Microsoft AI Blog": "failing(1)",
     "Cohere Blog": "failing(1)",
     "AI21 Blog": "failing(1)",
@@ -24,18 +25,18 @@
     "arXiv cs.AI": {
       "count": 0,
       "url": "https://arxiv.org/rss/cs.AI",
-      "status": "empty",
-      "error": null,
-      "http_status": 200,
-      "response_time_ms": 116.2
+      "status": "error",
+      "error": "HTTP 403: Forbidden",
+      "http_status": 403,
+      "response_time_ms": null
     },
     "arXiv cs.LG": {
       "count": 0,
       "url": "https://arxiv.org/rss/cs.LG",
-      "status": "empty",
-      "error": null,
-      "http_status": 200,
-      "response_time_ms": 77.7
+      "status": "error",
+      "error": "HTTP 403: Forbidden",
+      "http_status": 403,
+      "response_time_ms": null
     },
     "arXiv cs.CL": {
       "count": 0,
@@ -48,10 +49,10 @@
     "arXiv cs.CV": {
       "count": 0,
       "url": "https://arxiv.org/rss/cs.CV",
-      "status": "empty",
-      "error": null,
-      "http_status": 200,
-      "response_time_ms": 121.7
+      "status": "error",
+      "error": "HTTP 403: Forbidden",
+      "http_status": 403,
+      "response_time_ms": null
     },
     "arXiv cs.RO": {
       "count": 0,
@@ -67,7 +68,7 @@
       "status": "ok",
       "error": null,
       "http_status": 200,
-      "response_time_ms": 424.1
+      "response_time_ms": 2300.8
     },
     "Lobste.rs AI": {
       "count": 20,
@@ -75,7 +76,7 @@
       "status": "ok",
       "error": null,
       "http_status": 200,
-      "response_time_ms": 344.7
+      "response_time_ms": 239.0
     },
     "AI News": {
       "count": 0,
@@ -83,7 +84,7 @@
       "status": "empty",
       "error": null,
       "http_status": 200,
-      "response_time_ms": 1553.8
+      "response_time_ms": 1440.3
     },
     "VentureBeat AI": {
       "count": 0,
@@ -99,7 +100,7 @@
       "status": "ok",
       "error": null,
       "http_status": 200,
-      "response_time_ms": 772.1
+      "response_time_ms": 729.4
     },
     "TechCrunch AI": {
       "count": 20,
@@ -107,7 +108,7 @@
       "status": "ok",
       "error": null,
       "http_status": 200,
-      "response_time_ms": 35.4
+      "response_time_ms": 54.8
     },
     "Towards Data Science": {
       "count": 20,
@@ -115,7 +116,7 @@
       "status": "ok",
       "error": null,
       "http_status": 200,
-      "response_time_ms": 138.1
+      "response_time_ms": 173.6
     },
     "Wired AI": {
       "count": 10,
@@ -123,7 +124,7 @@
       "status": "ok",
       "error": null,
       "http_status": 200,
-      "response_time_ms": 45.0
+      "response_time_ms": 42.8
     },
     "InfoQ AI": {
       "count": 15,
@@ -131,7 +132,7 @@
       "status": "ok",
       "error": null,
       "http_status": 200,
-      "response_time_ms": 334.1
+      "response_time_ms": 385.6
     },
     "Hugging Face Blog": {
       "count": 20,
@@ -139,15 +140,15 @@
       "status": "ok",
       "error": null,
       "http_status": 200,
-      "response_time_ms": 120.1
+      "response_time_ms": 80.5
     },
     "Google DeepMind": {
-      "count": 20,
+      "count": 0,
       "url": "https://deepmind.google/blog/rss.xml",
-      "status": "ok",
+      "status": "empty",
       "error": null,
       "http_status": 200,
-      "response_time_ms": 221.3
+      "response_time_ms": 69.7
     },
     "Microsoft AI Blog": {
       "count": 0,
@@ -163,7 +164,7 @@
       "status": "ok",
       "error": null,
       "http_status": 200,
-      "response_time_ms": 211.1
+      "response_time_ms": 70.2
     },
     "Cohere Blog": {
       "count": 0,
@@ -171,7 +172,7 @@
       "status": "empty",
       "error": null,
       "http_status": 200,
-      "response_time_ms": 1002.1
+      "response_time_ms": 610.1
     },
     "AI21 Blog": {
       "count": 0,
@@ -179,7 +180,7 @@
       "status": "empty",
       "error": null,
       "http_status": 200,
-      "response_time_ms": 223.7
+      "response_time_ms": 333.5
     },
     "NVIDIA Research": {
       "count": 20,
@@ -187,7 +188,7 @@
       "status": "ok",
       "error": null,
       "http_status": 200,
-      "response_time_ms": 116.1
+      "response_time_ms": 143.0
     },
     "EU AI Act": {
       "count": 20,
@@ -195,7 +196,7 @@
       "status": "ok",
       "error": null,
       "http_status": 200,
-      "response_time_ms": 933.2
+      "response_time_ms": 1240.3
     },
     "Future of Life AI": {
       "count": 0,
@@ -203,7 +204,7 @@
       "status": "empty",
       "error": null,
       "http_status": 200,
-      "response_time_ms": 450.6
+      "response_time_ms": 483.9
     },
     "Stanford HAI": {
       "count": 0,
@@ -211,7 +212,7 @@
       "status": "empty",
       "error": null,
       "http_status": 200,
-      "response_time_ms": 147.8
+      "response_time_ms": 155.3
     },
     "EPIC AI": {
       "count": 10,
@@ -219,7 +220,7 @@
       "status": "ok",
       "error": null,
       "http_status": 200,
-      "response_time_ms": 90.1
+      "response_time_ms": 111.0
     }
   }
 }
